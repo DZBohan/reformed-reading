@@ -3,3 +3,7 @@ site/
 __pycache__/
 *.pyc
 .DS_Store
+
+# 工作模式、日志只留本地，不进 GitHub（Bohan 2026-12-15：GitHub 只存结果）
+AGENTS.md
+logs/
