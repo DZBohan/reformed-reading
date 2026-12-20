@@ -13,10 +13,10 @@ no paywall, no JavaScript required to read a chapter.
 
 ## Current contents
 
-**Herman Bavinck, *Magnalia Dei*** (Dutch original, 1909) — **chapters 1–20 of 24 published**:
+**Herman Bavinck, *Magnalia Dei*** (Dutch original, 1909) — **chapters 1–21 of 24 published**:
 the highest good · knowing God · general revelation · the value of general revelation ·
 special revelation (mode) · special revelation (content) · Scripture · Scripture and the creeds ·
-the being of God · the triune God · creation and providence · the origin, nature and destiny of man · sin and death · the covenant of grace · the mediator of the covenant · the divine and human nature of Christ · the work of Christ in his humiliation · the work of Christ in his exaltation · the gift of the Holy Spirit · the calling. The rest are in progress.
+the being of God · the triune God · creation and providence · the origin, nature and destiny of man · sin and death · the covenant of grace · the mediator of the covenant · the divine and human nature of Christ · the work of Christ in his humiliation · the work of Christ in his exaltation · the gift of the Holy Spirit · the calling · justification. The rest are in progress.
 
 Scripture references follow the **Chinese Union Version (和合本)** numbering throughout. Where
 that differs from the original's Dutch Statenvertaling numbering — or where the original appears
