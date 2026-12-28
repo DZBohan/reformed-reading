@@ -18,6 +18,10 @@ the highest good · knowing God · general revelation · the value of general re
 special revelation (mode) · special revelation (content) · Scripture · Scripture and the creeds ·
 the being of God · the triune God · creation and providence · the origin, nature and destiny of man · sin and death · the covenant of grace · the mediator of the covenant · the divine and human nature of Christ · the work of Christ in his humiliation · the work of Christ in his exaltation · the gift of the Holy Spirit · the calling · justification · sanctification · the church of Christ · eternal life.
 
+**Abraham Kuyper, *Souvereiniteit in eigen kring*** (Dutch original, 1880) — **published in full**:
+the address given at the opening of the Free University of Amsterdam on 20 October 1880
+("Sphere Sovereignty"), as a single page.
+
 Scripture references follow the **Chinese Union Version (和合本)** numbering throughout. Where
 that differs from the original's Dutch Statenvertaling numbering — or where the original appears
 to misquote — the difference is recorded in an **end-of-chapter footnote** (see `CONVENTIONS` in
@@ -48,9 +52,12 @@ reformed-reading/
     ├── stylesheets/
     │   └── extra.css    # footnote typography overrides (see warning below)
     └── books/
-        └── magnalia-dei/
-            ├── index.md # book home (introduction + 24-chapter table of contents)
-            └── NN.md    # one file per chapter, filled from reformed-translation
+        ├── magnalia-dei/
+        │   ├── index.md # book home (introduction + 24-chapter table of contents)
+        │   └── NN.md    # one file per chapter, filled from reformed-translation
+        └── kuyper-souvereiniteit/
+            ├── index.md # book home
+            └── text.md  # the whole address on one page
 ```
 
 ## Content pipeline (fully automated after push)
@@ -109,7 +116,7 @@ two-digit footnote numbers are not clipped, and normalises item line-height and 
 
 ## Copyright
 
-The **source texts are public domain** (Bavinck's Dutch original, 1909). Modern English
+The **source texts are public domain** (Bavinck's Dutch original, 1909; Kuyper's Dutch original, 1880). Modern English
 translations remain under copyright and are **not** used here — everything is translated directly
 from the public-domain original.
 

@@ -4,7 +4,8 @@
 
 ## 书库
 
-- [**Magnalia Dei · 神的大作为**](books/magnalia-dei/index.md) — Herman Bavinck（1909，荷兰文原著）·系统神学·24 章·翻译进行中
+- [**Magnalia Dei · 神的大作为**](books/magnalia-dei/index.md) — Herman Bavinck（1909，荷兰文原著）·系统神学·前言和 24 章·已译完
+- [**各自领域内的主权**](books/kuyper-souvereiniteit/index.md) — Abraham Kuyper（1880，荷兰文原著）·自由大学开校演说·已译完
 
 ---
 
