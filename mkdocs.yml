@@ -46,6 +46,7 @@ nav:
   - 书库:
       - Magnalia Dei · 神的大作为:
           - 目录: books/magnalia-dei/index.md
+          - 前言: books/magnalia-dei/00.md
           - 第一章　至高的善: books/magnalia-dei/01.md
           - 第二章　认识神: books/magnalia-dei/02.md
           - 第三章　普遍启示: books/magnalia-dei/03.md

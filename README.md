@@ -13,7 +13,7 @@ no paywall, no JavaScript required to read a chapter.
 
 ## Current contents
 
-**Herman Bavinck, *Magnalia Dei*** (Dutch original, 1909) — **all 24 chapters published**:
+**Herman Bavinck, *Magnalia Dei*** (Dutch original, 1909) — **the author's preface and all 24 chapters published**:
 the highest good · knowing God · general revelation · the value of general revelation ·
 special revelation (mode) · special revelation (content) · Scripture · Scripture and the creeds ·
 the being of God · the triune God · creation and providence · the origin, nature and destiny of man · sin and death · the covenant of grace · the mediator of the covenant · the divine and human nature of Christ · the work of Christ in his humiliation · the work of Christ in his exaltation · the gift of the Holy Spirit · the calling · justification · sanctification · the church of Christ · eternal life.
